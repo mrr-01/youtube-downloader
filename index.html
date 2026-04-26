@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>YouTube Downloader | Modern & Fast</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-card">
+        <h1>YouTube Downloader</h1>
+        <div class="sub">High quality · Fast · Modern interface</div>
+
+        <div class="input-group">
+            <label>🔗 VIDEO URL</label>
+            <input type="text" id="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off">
+        </div>
+
+        <div class="input-group">
+            <label>📀 FORMAT TYPE</label>
+            <select id="type">
+                <option value="video">🎬 Video (MP4)</option>
+                <option value="audio">🎵 Audio only</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>⚙️ QUALITY</label>
+            <select id="quality">
+                <option value="best">✨ Best Quality</option>
+                <option value="1080p">📺 1080p Full HD</option>
+                <option value="720p">📱 720p HD</option>
+                <option value="480p">💠 480p</option>
+                <option value="360p">🌀 360p</option>
+            </select>
+        </div>
+
+        <div class="input-group" id="audio_format_group" style="display: none;">
+            <label>🎧 AUDIO FORMAT</label>
+            <select id="audio_format">
+                <option value="mp3">MP3 (Best compatibility)</option>
+                <option value="m4a">M4A (Apple)</option>
+                <option value="webm">WebM (Opus)</option>
+            </select>
+        </div>
+
+        <button class="btn-download" id="downloadBtn">
+            <span>⬇️</span> Download Now
+        </button>
+
+        <div id="statusContainer" class="status-area"></div>
+        <div id="videoInfoPanel" class="info-panel hidden"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
